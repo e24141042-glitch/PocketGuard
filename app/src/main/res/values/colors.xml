@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Blue colors -->
+    <color name="blue_200">#81D4FA</color>  <!-- Light Blue 200 -->
+    <color name="blue_500">#2196F3</color>  <!-- Blue 500 -->
+    <color name="blue_700">#1976D2</color>  <!-- Blue 700 -->
+    
+    <!-- Green colors -->
+    <color name="green_200">#A5D6A7</color>  <!-- Light Green 200 -->
+    <color name="green_500">#4CAF50</color>  <!-- Green 500 -->
+    <color name="green_700">#388E3C</color>  <!-- Green 700 -->
+    
+    <!-- Standard colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Legacy color names for compatibility -->
+    <color name="purple_200">@color/blue_200</color>
+    <color name="purple_500">@color/blue_500</color>
+    <color name="purple_700">@color/blue_700</color>
+    <color name="teal_200">@color/green_200</color>
+    <color name="teal_700">@color/green_700</color>
+</resources>
